@@ -1,9 +1,9 @@
 # GitHub stats for NaNIsaac
 
-Generated 2026-12-02T03:05:05Z (UTC). Dashboard: https://nanisaac.github.io/stats/
+Generated 2026-12-03T07:51:13Z (UTC). Dashboard: https://nanisaac.github.io/stats/
 Private repositories are included only in totals.
 
-Last 7 days: 0 contributions (-100% vs the week before), 262 pull requests merged, 101 issues closed and 77 opened, 183 CI runs, 99% green, 0 page views (-100% vs the week before).
+Last 7 days: 0 contributions (-100% vs the week before), 262 pull requests merged, 101 issues closed and 77 opened, 138 CI runs, 99% green, 0 page views.
 
 ## Totals
 
@@ -13,8 +13,8 @@ Last 7 days: 0 contributions (-100% vs the week before), 262 pull requests merge
 - Own commits in the last 12 months: 3238 (+713267 / -203011 lines)
 - Merged pull requests: 965 (40 upstream)
 - Open issues: 68
-- Views in the last 14 days: 63; clones: 553
-- GitHub Actions in the last 30 days: 1358 runs, 96% of finished runs succeeded
+- Views in the last 14 days: 60; clones: 284
+- GitHub Actions in the last 30 days: 1348 runs, 96% of finished runs succeeded
 
 ## Contributions by year
 
@@ -30,9 +30,9 @@ Last 7 days: 0 contributions (-100% vs the week before), 262 pull requests merge
 
 | Repository | Language | Stars | Open issues | Commits (12 mo) | Views (14 d) | Last push |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| [codigest](https://github.com/NaNIsaac/codigest) | Rust | 1 | 5 | 257 | 0 | 2026-12-01 |
+| [codigest](https://github.com/NaNIsaac/codigest) | Rust | 1 | 5 | 253 | 0 | 2026-12-01 |
 | [XRefine](https://github.com/NaNIsaac/XRefine) | Python | 1 | 5 | 122 | 0 | 2026-12-01 |
-| [xray_ooguy](https://github.com/NaNIsaac/xray_ooguy) | JavaScript | 1 | 1 | 114 | 1 | 2026-11-13 |
+| [xray_ooguy](https://github.com/NaNIsaac/xray_ooguy) | JavaScript | 1 | 1 | 114 | 0 | 2026-11-13 |
 | [ReflectoExp](https://github.com/NaNIsaac/ReflectoExp) | Jupyter Notebook | 1 | 0 | 103 | 0 | 2026-12-01 |
 | [NaNIsaac.github.io](https://github.com/NaNIsaac/NaNIsaac.github.io) | JavaScript | 1 | 1 | 99 | 0 | 2026-11-15 |
 | [QoraPhase](https://github.com/NaNIsaac/QoraPhase) | Python | 1 | 8 | 87 | 2 | 2026-12-01 |
@@ -41,7 +41,7 @@ Last 7 days: 0 contributions (-100% vs the week before), 262 pull requests merge
 | [CXD](https://github.com/NaNIsaac/CXD) | Python | 0 | 6 | 66 | 0 | 2026-12-01 |
 | [QoraDFXM](https://github.com/NaNIsaac/QoraDFXM) | Python | 0 | 1 | 63 | 0 | 2026-12-01 |
 | [QoraGeom](https://github.com/NaNIsaac/QoraGeom) | Python | 0 | 1 | 61 | 0 | 2026-12-01 |
-| [NaNIsaac](https://github.com/NaNIsaac/NaNIsaac) | Python | 2 | 2 | 60 | 0 | 2026-12-01 |
+| [NaNIsaac](https://github.com/NaNIsaac/NaNIsaac) | Python | 2 | 2 | 60 | 0 | 2026-12-02 |
 | [QoraPhaseCU](https://github.com/NaNIsaac/QoraPhaseCU) | C++ | 0 | 0 | 57 | 0 | 2026-12-01 |
 | [.github](https://github.com/NaNIsaac/.github) | Python | 0 | 2 | 56 | 0 | 2026-12-01 |
 | [hangeul](https://github.com/NaNIsaac/hangeul) | Python | 0 | 0 | 43 | 0 | 2026-12-01 |
@@ -50,17 +50,17 @@ Last 7 days: 0 contributions (-100% vs the week before), 262 pull requests merge
 | [seltools](https://github.com/NaNIsaac/seltools) | Python | 0 | 0 | 37 | 0 | 2026-12-01 |
 | [ReflectoFit](https://github.com/NaNIsaac/ReflectoFit) | Python | 0 | 1 | 37 | 0 | 2026-11-16 |
 | [clippath](https://github.com/NaNIsaac/clippath) | Rust | 0 | 1 | 33 | 0 | 2026-12-01 |
-| [roi_rectangle](https://github.com/NaNIsaac/roi_rectangle) | Python | 1 | 0 | 33 | 1 | 2026-12-01 |
+| [roi_rectangle](https://github.com/NaNIsaac/roi_rectangle) | Python | 1 | 0 | 33 | 0 | 2026-12-01 |
 | [splotter](https://github.com/NaNIsaac/splotter) | Python | 0 | 1 | 31 | 0 | 2026-12-01 |
 | [pure-py-engine](https://github.com/NaNIsaac/pure-py-engine) | Python | 0 | 0 | 30 | 0 | 2026-12-01 |
 | [insitu-heating-xrd](https://github.com/NaNIsaac/insitu-heating-xrd) | Python | 0 | 0 | 26 | 0 | 2026-12-01 |
 | [isaac-corpus](https://github.com/NaNIsaac/isaac-corpus) | Python | 0 | 0 | 24 | 0 | 2026-10-24 |
-| [docs](https://github.com/NaNIsaac/docs) | Python | 0 | 1 | 23 | 1 | 2026-12-01 |
+| [docs](https://github.com/NaNIsaac/docs) | Python | 0 | 1 | 23 | 0 | 2026-12-01 |
 | [Reflecto](https://github.com/NaNIsaac/Reflecto) | Python | 1 | 0 | 20 | 0 | 2026-12-01 |
 | [orc-canary](https://github.com/NaNIsaac/orc-canary) | Python | 0 | 0 | 20 | 0 | 2026-11-13 |
 | [ReflectoSim](https://github.com/NaNIsaac/ReflectoSim) | Python | 0 | 1 | 18 | 0 | 2026-11-16 |
 | [gh-garden](https://github.com/NaNIsaac/gh-garden) | Rust | 0 | 1 | 17 | 0 | 2026-10-30 |
-| [stats](https://github.com/NaNIsaac/stats) | Python | 0 | 0 | 16 | 0 | 2026-12-01 |
+| [stats](https://github.com/NaNIsaac/stats) | Python | 0 | 0 | 16 | 0 | 2026-12-02 |
 | [9c-sim](https://github.com/NaNIsaac/9c-sim) | Python | 0 | 0 | 14 | 0 | 2026-12-01 |
 | [eml](https://github.com/NaNIsaac/eml) | Python | 0 | 0 | 14 | 0 | 2026-12-01 |
 | [DiffractoLearn](https://github.com/NaNIsaac/DiffractoLearn) | Python | 0 | 0 | 13 | 0 | 2026-12-01 |
