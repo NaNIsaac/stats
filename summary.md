@@ -1,9 +1,9 @@
 # GitHub stats for NaNIsaac
 
-Generated 2026-12-20T12:38:28Z (UTC). Dashboard: https://nanisaac.github.io/stats/
+Generated 2026-12-20T21:46:53Z (UTC). Dashboard: https://nanisaac.github.io/stats/
 Private repositories are included only in totals.
 
-Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77 opened, 30 CI runs, 100% green, 0 page views.
+Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77 opened, 28 CI runs, 100% green, 0 page views.
 
 ## Totals
 
@@ -14,7 +14,7 @@ Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77
 - Merged pull requests: 965 (40 upstream)
 - Open issues: 66
 - Views in the last 14 days: 58; clones: 94
-- GitHub Actions in the last 30 days: 385 runs, 99% of finished runs succeeded
+- GitHub Actions in the last 30 days: 387 runs, 99% of finished runs succeeded
 
 ## Contributions by year
 
@@ -34,9 +34,9 @@ Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77
 | [XRefine](https://github.com/NaNIsaac/XRefine) | Python | 1 | 5 | 122 | 0 | 2026-12-01 |
 | [xray_ooguy](https://github.com/NaNIsaac/xray_ooguy) | JavaScript | 1 | 1 | 114 | 0 | 2026-11-13 |
 | [NaNIsaac.github.io](https://github.com/NaNIsaac/NaNIsaac.github.io) | JavaScript | 1 | 1 | 99 | 0 | 2026-12-15 |
-| [ReflectoExp](https://github.com/NaNIsaac/ReflectoExp) | Jupyter Notebook | 1 | 0 | 91 | 0 | 2026-12-01 |
 | [QoraPhase](https://github.com/NaNIsaac/QoraPhase) | Python | 1 | 8 | 87 | 0 | 2026-12-01 |
 | [QoraFlow](https://github.com/NaNIsaac/QoraFlow) | Jupyter Notebook | 8 | 4 | 82 | 0 | 2026-12-06 |
+| [ReflectoExp](https://github.com/NaNIsaac/ReflectoExp) | Jupyter Notebook | 1 | 0 | 79 | 0 | 2026-12-01 |
 | [QoraHolo](https://github.com/NaNIsaac/QoraHolo) | C++ | 0 | 0 | 78 | 0 | 2026-12-01 |
 | [CXD](https://github.com/NaNIsaac/CXD) | Python | 0 | 6 | 66 | 0 | 2026-12-01 |
 | [QoraDFXM](https://github.com/NaNIsaac/QoraDFXM) | Python | 0 | 1 | 63 | 0 | 2026-12-01 |
