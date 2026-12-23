@@ -1,9 +1,9 @@
 # GitHub stats for NaNIsaac
 
-Generated 2026-12-23T14:03:10Z (UTC). Dashboard: https://nanisaac.github.io/stats/
+Generated 2026-12-23T23:15:24Z (UTC). Dashboard: https://nanisaac.github.io/stats/
 Private repositories are included only in totals.
 
-Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77 opened, 68 CI runs, 100% green, 0 page views.
+Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77 opened, 74 CI runs, 100% green, 0 page views.
 
 ## Totals
 
@@ -14,7 +14,7 @@ Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77
 - Merged pull requests: 965 (40 upstream)
 - Open issues: 67
 - Views in the last 14 days: 58; clones: 94
-- GitHub Actions in the last 30 days: 398 runs, 99% of finished runs succeeded
+- GitHub Actions in the last 30 days: 409 runs, 100% of finished runs succeeded
 
 ## Contributions by year
 
@@ -37,12 +37,12 @@ Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77
 | [QoraPhase](https://github.com/NaNIsaac/QoraPhase) | Python | 1 | 8 | 87 | 0 | 2026-12-01 |
 | [QoraFlow](https://github.com/NaNIsaac/QoraFlow) | Jupyter Notebook | 8 | 4 | 82 | 0 | 2026-12-06 |
 | [QoraHolo](https://github.com/NaNIsaac/QoraHolo) | C++ | 0 | 0 | 78 | 0 | 2026-12-01 |
-| [ReflectoExp](https://github.com/NaNIsaac/ReflectoExp) | Jupyter Notebook | 1 | 0 | 69 | 0 | 2026-12-01 |
-| [CXD](https://github.com/NaNIsaac/CXD) | Python | 0 | 6 | 68 | 0 | 2026-12-23 |
+| [CXD](https://github.com/NaNIsaac/CXD) | Python | 0 | 6 | 69 | 0 | 2026-12-23 |
 | [QoraDFXM](https://github.com/NaNIsaac/QoraDFXM) | Python | 0 | 1 | 63 | 0 | 2026-12-01 |
 | [QoraGeom](https://github.com/NaNIsaac/QoraGeom) | Python | 0 | 1 | 62 | 0 | 2026-12-23 |
 | [NaNIsaac](https://github.com/NaNIsaac/NaNIsaac) | Python | 2 | 2 | 60 | 0 | 2026-12-23 |
 | [QoraPhaseCU](https://github.com/NaNIsaac/QoraPhaseCU) | C++ | 0 | 0 | 57 | 0 | 2026-12-01 |
+| [ReflectoExp](https://github.com/NaNIsaac/ReflectoExp) | Jupyter Notebook | 1 | 0 | 57 | 0 | 2026-12-01 |
 | [.github](https://github.com/NaNIsaac/.github) | Python | 0 | 2 | 56 | 0 | 2026-12-01 |
 | [hangeul](https://github.com/NaNIsaac/hangeul) | Python | 0 | 0 | 43 | 0 | 2026-12-01 |
 | [ReflectoFit](https://github.com/NaNIsaac/ReflectoFit) | Python | 0 | 0 | 40 | 0 | 2026-12-04 |
@@ -58,9 +58,9 @@ Last 7 days: 0 contributions, 262 pull requests merged, 101 issues closed and 77
 | [docs](https://github.com/NaNIsaac/docs) | Python | 0 | 1 | 23 | 0 | 2026-12-01 |
 | [orc-canary](https://github.com/NaNIsaac/orc-canary) | Python | 0 | 0 | 20 | 0 | 2026-11-13 |
 | [ReflectoSim](https://github.com/NaNIsaac/ReflectoSim) | Python | 0 | 1 | 18 | 0 | 2026-11-16 |
-| [Reflecto](https://github.com/NaNIsaac/Reflecto) | Python | 1 | 0 | 17 | 0 | 2026-12-01 |
 | [gh-garden](https://github.com/NaNIsaac/gh-garden) | Rust | 0 | 1 | 17 | 0 | 2026-10-30 |
 | [stats](https://github.com/NaNIsaac/stats) | Python | 0 | 0 | 16 | 0 | 2026-12-23 |
+| [Reflecto](https://github.com/NaNIsaac/Reflecto) | Python | 1 | 0 | 15 | 0 | 2026-12-01 |
 | [9c-sim](https://github.com/NaNIsaac/9c-sim) | Python | 0 | 0 | 14 | 0 | 2026-12-01 |
 | [eml](https://github.com/NaNIsaac/eml) | Python | 0 | 0 | 14 | 0 | 2026-12-01 |
 | [DiffractoLearn](https://github.com/NaNIsaac/DiffractoLearn) | Python | 0 | 0 | 13 | 0 | 2026-12-01 |
