@@ -24,7 +24,7 @@ jobs:
         with:
           ref: data
           path: site/data
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
       # STATS_TOKEN must belong to the owner to see private repositories and traffic;
       # when it is missing or rejected the run falls back to GITHUB_TOKEN for public data.
       - run: uv run collect.py site/data
@@ -39,7 +39,7 @@ jobs:
           git add -A
           git diff --cached --quiet || { git commit -q -m "chore: update stats" && git push; }
       - uses: actions/configure-pages@v6.0.0
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: site
 
